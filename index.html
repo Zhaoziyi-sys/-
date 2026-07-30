@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>世界著名瀑布（按大洲）</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+e2n0gYJ2kqQJk4T2HcQ2K3T9V6T9Kq3rj9g6w5gk=" crossorigin=""/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>世界著名瀑布（按大洲）</h1>
+    <p>点击左侧大洲查看该大洲地图上的著名瀑布位置，点击标记查看图片与介绍。</p>
+  </header>
+
+  <main>
+    <aside id="sidebar">
+      <h2>选择大洲</h2>
+      <div id="continent-list">
+        <!-- 按钮由 JavaScript 动态生成 -->
+      </div>
+      <hr />
+      <div id="legend">
+        <p><strong>使用说明</strong></p>
+        <ul>
+          <li>点击大洲：在地图上显示该大洲瀑布</li>
+          <li>点击标记：查看瀑布图片与中文介绍</li>
+          <li>图片加载失败会显示占位图</li>
+        </ul>
+      </div>
+    </aside>
+
+    <section id="map-wrap">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>数据和图片来源示例：维基共享资源 / 占位图。你可以在 data.js 中替换图片与介绍以便定制。</p>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o9N1j8kL1f6qBoZk+Yk0g1Q4rY6w7qX1lP3uF0R6G3k=" crossorigin=""></script>
+
+  <!-- 数据与应用逻辑 -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
